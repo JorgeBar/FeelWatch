@@ -57,6 +57,14 @@
             autocomplete="off"
             required
             value="">
+            <label class="label" for="tags">Tags</label>
+            <input
+            class="textarea"
+            type="text"
+            id="list-tags"
+            name="tags"
+            value=""
+            />
             <label class="label" for="description">Description</label>
             <textarea
             class="textarea"
@@ -66,16 +74,15 @@
             rows="10" 
             required>
             </textarea>
-            <label class="label" for="tags">Tags</label>
-            <input
-            class="textarea"
-            type="text"
-            id="list-tags"
-            name="tags"
-            value=""
-            />
-            
-           <button type="button" id="addMovieButton">Add Movie</button>
+            <div>
+              <button type="button" id="addMovieButton">Add Movie</button>
+              <input 
+              class="addmovie"
+              type="text"
+              id="serachingmovie"
+              >
+            </div>
+
             <button class="form-btn" type="submit">Save list</button>
 
           
